@@ -1,0 +1,8 @@
+{
+  "name": "brilliant-kitten-a50a2b",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  }
+}
